@@ -1,0 +1,18 @@
+# Evidencias gravadas (imagens de pessoas: nunca publicar)
+eventos/
+eventos_*/
+
+# Configuracao local
+calibracao.json
+
+# Pesos do modelo (baixados automaticamente)
+*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Cameras locais (enderecos e senhas)
+cameras.json
